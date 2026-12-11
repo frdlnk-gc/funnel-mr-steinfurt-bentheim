@@ -1,0 +1,35 @@
+{
+ "firma": "den Maschinenring",
+ "p": "#3A7A16",
+ "ort": "Saerbeck",
+ "umg": "Saerbeck · Greven · Emsdetten",
+ "zentrum": [
+  52.1747399,
+  7.6189473
+ ],
+ "logo": "logo-hd.png",
+ "stelle": "Landwirtschaftlicher Mitarbeiter (m/w/d)",
+ "quote": "Dich erwartet eine abwechslungsreiche Tätigkeit, bei der kein Tag wie der andere ist.",
+ "q_photo": [
+  "img/foto-hd-bullen-stall.jpg",
+  "50% 25%"
+ ],
+ "gruende": [
+  [
+   "Bis zu 3.500 €",
+   "pro Monat"
+  ],
+  [
+   "Voll ausgestatteter",
+   "Firmenwagen"
+  ],
+  [
+   "Unbefristet",
+   "Voll- oder Teilzeit"
+  ]
+ ],
+ "g_photo": [
+  "img/foto-hd-fuettern-kuehe.jpg",
+  "40% 40%"
+ ]
+}

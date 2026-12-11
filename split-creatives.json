@@ -1,0 +1,98 @@
+[
+ {
+  "logo": "logo-hd.png",
+  "primary": "#3A7A16",
+  "cta": "Job-Angebot in 60 Sekunden erhalten",
+  "kicker": "WIR SUCHEN IN SAERBECK (48369)",
+  "headline": [
+   "Landwirtschaftlicher",
+   "Mitarbeiter (m/w/d)"
+  ],
+  "name": "V02-wir-suchen",
+  "foto": "img/foto-hd-kuh-stroh.jpg",
+  "panel": "top",
+  "panel_hoehe": 0.5,
+  "fokus": [
+   0.5,
+   0.45
+  ]
+ },
+ {
+  "logo": "logo-hd.png",
+  "primary": "#3A7A16",
+  "cta": "Job-Angebot in 60 Sekunden erhalten",
+  "kicker": "WIR SUCHEN IN SAERBECK (48369)",
+  "headline": [
+   "Landwirtschaftlicher",
+   "Mitarbeiter (m/w/d)"
+  ],
+  "name": "V02-wir-suchen_9x16",
+  "foto": "img/foto-hd-kuh-stroh.jpg",
+  "panel": "top",
+  "panel_hoehe": 0.5,
+  "fokus": [
+   0.5,
+   0.45
+  ],
+  "format": "9x16",
+  "fokus_9x16": [
+   0.5,
+   0.3
+  ],
+  "zoom_9x16": 1.0
+ },
+ {
+  "logo": "logo-hd.png",
+  "primary": "#3A7A16",
+  "cta": "Job-Angebot in 60 Sekunden erhalten",
+  "kicker": "WIR SUCHEN IN SAERBECK (48369)",
+  "headline": [
+   "Landwirtschaftlicher",
+   "Mitarbeiter (m/w/d)"
+  ],
+  "name": "V03-checkliste",
+  "foto": "img/foto-hd-stall-futter.jpg",
+  "panel": "bottom",
+  "panel_hoehe": 0.58,
+  "panel_bg": "#FFFFFF",
+  "fokus": [
+   0.5,
+   0.15
+  ],
+  "checkliste": [
+   "Bis zu 3.500 € pro Monat",
+   "Voll ausgestatteter Firmenwagen",
+   "Unbefristet – Voll- oder Teilzeit"
+  ]
+ },
+ {
+  "logo": "logo-hd.png",
+  "primary": "#3A7A16",
+  "cta": "Job-Angebot in 60 Sekunden erhalten",
+  "kicker": "WIR SUCHEN IN SAERBECK (48369)",
+  "headline": [
+   "Landwirtschaftlicher",
+   "Mitarbeiter (m/w/d)"
+  ],
+  "name": "V03-checkliste_9x16",
+  "foto": "img/foto-hd-stall-futter.jpg",
+  "panel": "bottom",
+  "panel_hoehe": 0.58,
+  "panel_bg": "#FFFFFF",
+  "fokus": [
+   0.5,
+   0.5
+  ],
+  "checkliste": [
+   "Bis zu 3.500 € pro Monat",
+   "Voll ausgestatteter Firmenwagen",
+   "Unbefristet – Voll- oder Teilzeit"
+  ],
+  "format": "9x16",
+  "fokus_9x16": [
+   0.5,
+   0.4
+  ],
+  "zoom_9x16": 1.0
+ }
+]
