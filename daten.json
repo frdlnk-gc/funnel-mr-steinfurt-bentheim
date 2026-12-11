@@ -1,0 +1,141 @@
+{
+ "firma": "Maschinenring Steinfurt-Bentheim",
+ "firma_genitiv": "vom Maschinenring Steinfurt-Bentheim",
+ "stelle": "Landwirtschaftlicher Mitarbeiter (m/w/d)",
+ "ort": "Saerbeck",
+ "plz": "48369",
+ "branche": "landwirtschaft",
+ "stelle_id": 1551,
+ "farbe_primary": "#3A7A16",
+ "farbe_secondary": "#63B32E",
+ "region_badge": "Saerbeck & Umgebung",
+ "benefit_top": "Bis zu 3.500 € pro Monat",
+ "benefits": [
+  "Bis zu 3.500 € pro Monat",
+  "Voll ausgestatteter Firmenwagen",
+  "Unbefristeter Arbeitsvertrag – Voll- oder Teilzeit",
+  "Urlaubsgeld & betriebliche Altersvorsorge",
+  "Flexible Arbeitszeiten",
+  "Jobrad-Leasing & Fahrtkostenzuschuss",
+  "Rabatte bei Partnerunternehmen",
+  "Betriebsausflüge, Mitarbeiter-Events & regelmäßige Firmenfeiern",
+  "Freundliches Arbeitsklima"
+ ],
+ "aufgaben": [
+  "Du versorgst und betreust die Tiere auf unseren Mitgliedsbetrieben: Fütterung, Melken und allgemeine Stallarbeiten",
+  "Du übernimmst Feld- und Ackerarbeiten und bedienst landwirtschaftliche Maschinen",
+  "Du arbeitest vielseitig an wechselnden Einsatzorten in der Region – kein Tag ist wie der andere",
+  "Fällt ein Betriebsleiter aus, führst du den Betrieb eigenverantwortlich weiter – wir arbeiten dich Schritt für Schritt in die stellvertretende Betriebsleitung ein"
+ ],
+ "anforderung": "Du hast eine landwirtschaftliche Ausbildung oder ein Studium im Bereich Landwirtschaft abgeschlossen – oder bist Quereinsteiger mit mindestens 4 Jahren Berufserfahrung auf landwirtschaftlichen Betrieben. Du bist ein positiver Hands-on-Typ, arbeitest selbstständig und strukturiert, bleibst auch unter Stress ruhig und besonnen und hast den Führerschein der Klasse B und T.",
+ "fachrichtungen_frage": "Was ist dein beruflicher Hintergrund?",
+ "fachrichtungen": [
+  {
+   "label": "Landwirtschaftliche Ausbildung",
+   "icon": "🚜",
+   "qualifikationen": [
+    {
+     "label": "Schwerpunkt Tierhaltung / Melken",
+     "icon": "🐄"
+    },
+    {
+     "label": "Schwerpunkt Ackerbau / Maschinen",
+     "icon": "🌾"
+    },
+    {
+     "label": "Beides",
+     "icon": "🔄"
+    }
+   ]
+  },
+  {
+   "label": "Studium Landwirtschaft",
+   "icon": "🎓",
+   "qualifikationen": [
+    {
+     "label": "Schwerpunkt Tierhaltung / Melken",
+     "icon": "🐄"
+    },
+    {
+     "label": "Schwerpunkt Ackerbau / Maschinen",
+     "icon": "🌾"
+    },
+    {
+     "label": "Beides",
+     "icon": "🔄"
+    }
+   ]
+  },
+  {
+   "label": "Quereinstieg mit Praxis auf Höfen",
+   "icon": "💪",
+   "qualifikationen": [
+    {
+     "label": "4 Jahre oder mehr",
+     "icon": "⭐"
+    },
+    {
+     "label": "Weniger als 4 Jahre",
+     "icon": "🌱"
+    }
+   ]
+  },
+  {
+   "label": "Anderer Bereich",
+   "icon": "🔄",
+   "qualifikationen": [
+    {
+     "label": "Ausbildung in anderem Beruf",
+     "icon": "📘"
+    },
+    {
+     "label": "Erfahren ohne Ausbildung",
+     "icon": "💪"
+    },
+    {
+     "label": "Noch keine Berufserfahrung",
+     "icon": "🎒"
+    }
+   ]
+  }
+ ],
+ "fuehrerschein_optionen": [
+  {
+   "label": "Ja, Klasse B und T",
+   "icon": "🚜"
+  },
+  {
+   "label": "Nur Klasse B",
+   "icon": "🚗"
+  },
+  {
+   "label": "Nein",
+   "icon": "❌"
+  }
+ ],
+ "ueber": {
+  "fakten": [],
+  "text": "Der Betriebshilfsdienst und Maschinenring Steinfurt-Bentheim e.V. unterstützt landwirtschaftliche Betriebe in der Region – von der Versorgung der Tiere bis zur Bewirtschaftung der Felder. Fällt ein Betriebsleiter aus, zum Beispiel durch Krankheit, führt das Team den Betrieb weiter."
+ },
+ "kunde_tab": "137 MR Steinfurt-Bentheim",
+ "quelle": "https://mr-steinfurt-bentheim.green-careers.de",
+ "logo": "logo.png",
+ "hero_bild": "img/f01-stall-futter.jpg",
+ "bilder": [
+  "img/f02-fuettern-kuehe.jpg",
+  "img/f09-team-schlepper.jpg",
+  "img/f05-ferkel.jpg",
+  "img/f08-schlepper-einsatz.jpg",
+  "img/f06-kaelber-traenke.jpg",
+  "img/f10-team-stall.jpg",
+  "img/f11-firmenwagen.jpg",
+  "img/f12-gruenes-zentrum.jpg"
+ ],
+ "karte": {
+  "bild": "img/karte.jpg",
+  "label": "Saerbeck (48369)"
+ },
+ "meta_geo": [
+  "Hembergener Str. 10, 48369 Saerbeck"
+ ]
+}
