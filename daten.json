@@ -2,18 +2,18 @@
  "firma": "Maschinenring Steinfurt-Bentheim",
  "firma_genitiv": "vom Maschinenring Steinfurt-Bentheim",
  "stelle": "Landwirtschaftlicher Mitarbeiter (m/w/d)",
- "ort": "Saerbeck",
+ "ort": "der Grafschaft Bentheim",
  "plz": "48369",
  "branche": "landwirtschaft",
  "stelle_id": 1551,
  "farbe_primary": "#3A7A16",
  "farbe_secondary": "#63B32E",
- "region_badge": "Saerbeck & Umgebung",
+ "region_badge": "Einsatzgebiet Grafschaft Bentheim",
  "benefit_top": "Bis zu 3.500 € pro Monat",
  "benefits": [
   "Bis zu 3.500 € pro Monat",
-  "Voll ausgestatteter Firmenwagen",
-  "Unbefristeter Arbeitsvertrag – Voll- oder Teilzeit",
+  "Voll ausgestatteter Firmenwagen für deine Einsätze",
+  "Unbefristeter Arbeitsvertrag, Voll- oder Teilzeit",
   "Urlaubsgeld & betriebliche Altersvorsorge",
   "Flexible Arbeitszeiten",
   "Jobrad-Leasing & Fahrtkostenzuschuss",
@@ -22,10 +22,10 @@
   "Freundliches Arbeitsklima"
  ],
  "aufgaben": [
-  "Du versorgst und betreust die Tiere auf unseren Mitgliedsbetrieben: Fütterung, Melken und allgemeine Stallarbeiten",
-  "Du übernimmst Feld- und Ackerarbeiten und bedienst landwirtschaftliche Maschinen",
-  "Du arbeitest vielseitig an wechselnden Einsatzorten in der Region – kein Tag ist wie der andere",
-  "Fällt ein Betriebsleiter aus, führst du den Betrieb eigenverantwortlich weiter – wir arbeiten dich Schritt für Schritt in die stellvertretende Betriebsleitung ein"
+  "Fällt auf einem Hof in der Region ein Landwirt aus, zum Beispiel durch Krankheit, springst du ein und führst den Betrieb für diese Zeit weiter. Wir arbeiten dich Schritt für Schritt ein",
+  "Kein fester Arbeitsort: Mit deinem Firmenwagen fährst du zu den Höfen rund um Nordhorn (48527) und Neuenhaus (49828), wo du gerade gebraucht wirst",
+  "Du versorgst und betreust die Tiere: Fütterung, Melken und allgemeine Stallarbeiten",
+  "Du übernimmst Feld- und Ackerarbeiten und bedienst landwirtschaftliche Maschinen"
  ],
  "anforderung": "Du hast eine landwirtschaftliche Ausbildung oder ein Studium im Bereich Landwirtschaft abgeschlossen – oder bist Quereinsteiger mit mindestens 4 Jahren Berufserfahrung auf landwirtschaftlichen Betrieben. Du bist ein positiver Hands-on-Typ, arbeitest selbstständig und strukturiert, bleibst auch unter Stress ruhig und besonnen und hast den Führerschein der Klasse B und T.",
  "fachrichtungen_frage": "Was ist dein beruflicher Hintergrund?",
@@ -115,7 +115,7 @@
  ],
  "ueber": {
   "fakten": [],
-  "text": "Der Betriebshilfsdienst und Maschinenring Steinfurt-Bentheim e.V. unterstützt landwirtschaftliche Betriebe in der Region – von der Versorgung der Tiere bis zur Bewirtschaftung der Felder. Fällt ein Betriebsleiter aus, zum Beispiel durch Krankheit, führt das Team den Betrieb weiter."
+  "text": "Der Betriebshilfsdienst und Maschinenring Steinfurt-Bentheim e.V. hilft landwirtschaftlichen Betrieben, wenn der Betriebsleiter ausfällt, zum Beispiel durch Krankheit. Dann springt das Team auf dem Hof ein und führt den Betrieb weiter, von der Versorgung der Tiere bis zur Bewirtschaftung der Felder."
  },
  "kunde_tab": "137 MR Steinfurt-Bentheim",
  "quelle": "https://mr-steinfurt-bentheim.green-careers.de",
@@ -133,9 +133,11 @@
  ],
  "karte": {
   "bild": "img/karte.jpg",
-  "label": "Saerbeck (48369)"
+  "label": "Rund um Nordhorn (48527) und Neuenhaus (49828)",
+  "titel": "Dein Einsatzgebiet: Höfe in der Grafschaft Bentheim"
  },
  "meta_geo": [
   "Hembergener Str. 10, 48369 Saerbeck"
- ]
+ ],
+ "meta_geo_hinweis": "Meta-Umkreis von Jana gesetzt (11.12.2026): Nordhorn 40 km. Nicht ändern."
 }
